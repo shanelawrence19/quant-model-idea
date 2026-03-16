@@ -109,7 +109,7 @@ streamlit run app.py
 Then in your browser:
 1. Enter a stock ticker (AAPL, TSLA, MSFT, etc.)
 2. Select model type (XGBoost, LightGBM, Ridge, Random Forest)
-3. Click "🚀 Train Model" or "🔮 Get Prediction"
+3. Click "Train Model" or "Get Prediction"
 4. View interactive charts and metrics
 
 ### Using Command Line
@@ -304,8 +304,6 @@ backtester.print_summary(results)
 
 ## Future Enhancements
 
-- [ ] Web UI for single stock predictions
-- [ ] Portfolio optimization across multiple stocks
 - [ ] Real-time trading integration
 - [ ] Deep learning models (LSTM, Transformer)
 - [ ] Advanced risk management (Kelly criterion, dynamic sizing)
